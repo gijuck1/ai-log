@@ -1,0 +1,12 @@
+<ul class="post-list">
+  {% for post in include.posts %}
+  <li>
+    <time datetime="{{ post.date | date: '%Y-%m-%d' }}">{{ post.date | date: '%Y.%m.%d' }}</time>
+    <div>
+      <a href="{{ post.url | relative_url }}">{{ post.title | escape }}</a>
+      {% if post.summary %}<p>{{ post.summary | escape }}</p>{% endif %}
+    </div>
+    {% if post.result %}<span class="result" data-result="{{ post.result | escape }}">{{ post.result | escape }}</span>{% endif %}
+  </li>
+  {% endfor %}
+</ul>

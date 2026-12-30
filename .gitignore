@@ -1,0 +1,18 @@
+# Jekyll이 만드는 임시 파일
+_site/
+.jekyll-cache/
+.jekyll-metadata
+.sass-cache/
+
+# 영상은 유튜브에 올리고 링크만 답니다 (블로그 용량 한도 1GB)
+*.mp4
+*.mov
+*.avi
+*.mkv
+*.webm
+
+# 비밀 정보
+.env
+.env.*
+*.pem
+*.key

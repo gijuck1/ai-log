@@ -1,0 +1,21 @@
+# 블로그 기본 설정
+title: AI 작업 기록
+description: Claude와 헤르메스로 검토하고 만들어 본 것들의 기록. 실패한 것도 남깁니다.
+lang: ko
+timezone: Asia/Seoul
+
+# 블로그 주소: https://gijuck1.github.io/ai-log/
+url: "https://gijuck1.github.io"
+baseurl: "/ai-log"
+permalink: /:year/:month/:day/:title/
+
+markdown: kramdown
+kramdown:
+  input: GFM
+
+defaults:
+  - scope: { path: "", type: posts }
+    values: { layout: post }
+
+exclude:
+  - README.md

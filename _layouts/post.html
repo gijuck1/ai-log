@@ -1,0 +1,21 @@
+---
+layout: default
+---
+<article>
+  <header class="post-header">
+    <h1>{{ page.title | escape }}</h1>
+    <dl class="facts">
+      <div><dt>날짜</dt><dd><time datetime="{{ page.date | date: '%Y-%m-%d' }}">{{ page.date | date: '%Y.%m.%d' }}</time></dd></div>
+      {% if page.result %}<div><dt>결과</dt><dd><span class="result" data-result="{{ page.result | escape }}">{{ page.result | escape }}</span></dd></div>{% endif %}
+      {% if page.tools %}<div><dt>사용 도구</dt><dd>{{ page.tools | join: ', ' | escape }}</dd></div>{% endif %}
+    </dl>
+  </header>
+  <div class="post-body">
+{{ content }}
+  </div>
+  {% if page.tags.size > 0 %}
+  <footer class="tags">
+    {% for tag in page.tags %}<a href="{{ '/tags/' | relative_url }}#{{ tag | slugify }}">#{{ tag | escape }}</a>{% endfor %}
+  </footer>
+  {% endif %}
+</article>

@@ -1,0 +1,10 @@
+---
+layout: default
+---
+<h1>{{ site.title | escape }}</h1>
+<p class="intro">{{ site.description | escape }}</p>
+{% if site.posts.size > 0 %}
+{% include post-list.html posts=site.posts %}
+{% else %}
+<p class="empty">아직 올린 글이 없습니다.</p>
+{% endif %}
